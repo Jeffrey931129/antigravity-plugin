@@ -1,0 +1,28 @@
+# Miscellaneous
+*.log
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+.venv/
+
+# Secrets
+.env
+.env.*
+*.pem
+
+# Local AI tooling
+.claude/
+CLAUDE.md
+.agents/
+AGENTS.md
