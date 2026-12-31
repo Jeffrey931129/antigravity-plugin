@@ -1,6 +1,6 @@
 {
-  "id": "antigravity-theme",
-  "label": "Antigravity Theme",
+  "id": "starry-sky",
+  "label": "Starry Sky",
   "mode": "dark",
   "seeds": {
     "background": "#12162e",
@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-starlight.webp",
+      "src": "assets/starry-sky/home.webp",
       "rendering": "auto",
       "opacity": 0.95
     },
     "chat": {
-      "src": "assets/chat-starlight.webp",
+      "src": "assets/starry-sky/chat.webp",
       "rendering": "auto",
       "opacity": 0.65
     }

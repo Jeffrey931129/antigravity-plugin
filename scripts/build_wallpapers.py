@@ -6,9 +6,10 @@ from PIL import Image
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 ASSETS_DIR = ROOT_DIR / "assets"
+THEME_DIR = ASSETS_DIR / "starry-sky"
 CHAR_SRC = ASSETS_DIR / "character.png"
-HOME_OUT = ASSETS_DIR / "home-starlight.webp"
-CHAT_OUT = ASSETS_DIR / "chat-starlight.webp"
+HOME_OUT = THEME_DIR / "home.webp"
+CHAT_OUT = THEME_DIR / "chat.webp"
 
 W = 2560
 H = 1080
@@ -144,7 +145,7 @@ def load_character_layer() -> tuple[np.ndarray, np.ndarray]:
 
 
 def main() -> None:
-    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+    THEME_DIR.mkdir(parents=True, exist_ok=True)
     sky = build_base_sky()
 
     rng = np.random.default_rng(2026)
